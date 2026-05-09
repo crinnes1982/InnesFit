@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Innes Fit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #000000;
+    --silver: #A5ACAF;
+    --silver-light: #D4D8DA;
+    --silver-pale: #F0F2F3;
+    --white: #ffffff;
+    --text: #1a1a1a;
+    --muted: #666;
+    --accent: #A5ACAF;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--silver-pale);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 15px;
+  }
+
+  /* HEADER */
+  header {
+    background: var(--black);
+    padding: 48px 0 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: 'IF';
+    position: absolute;
+    right: -20px;
+    top: -20px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 280px;
+    color: rgba(255,255,255,0.03);
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 32px 36px;
+  }
+
+  .wordmark {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: var(--white);
+    letter-spacing: 2px;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .wordmark span {
+    color: var(--silver);
+  }
+
+  .doc-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--silver);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  .meta-row {
+    display: flex;
+    gap: 24px;
+    font-size: 12px;
+    color: rgba(165,172,175,0.7);
+  }
+
+  .silver-bar {
+    height: 4px;
+    background: linear-gradient(90deg, var(--silver) 0%, rgba(165,172,175,0.2) 100%);
+  }
+
+  /* MAIN */
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 32px 80px;
+  }
+
+  /* INTRO */
+  .intro {
+    background: var(--white);
+    border-left: 4px solid var(--black);
+    padding: 20px 24px;
+    margin-bottom: 36px;
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.75;
+  }
+
+  /* SECTIONS */
+  .section {
+    margin-bottom: 36px;
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--black);
+    padding: 13px 20px;
+    border-radius: 6px 6px 0 0;
+    margin-bottom: 0;
+  }
+
+  .section-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--silver);
+    line-height: 1;
+    min-width: 24px;
+  }
+
+  .section-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--white);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .section-body {
+    background: var(--white);
+    padding: 22px 24px;
+    border-radius: 0 0 6px 6px;
+    border: 1px solid var(--silver-light);
+    border-top: none;
+  }
+
+  .section-body p {
+    margin-bottom: 12px;
+    color: #2c2c2c;
+    font-size: 14px;
+  }
+
+  .section-body p:last-child { margin-bottom: 0; }
+
+  .sub-heading {
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--black);
+    margin: 16px 0 8px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--silver-light);
+  }
+
+  .sub-heading:first-child { margin-top: 0; }
+
+  ul {
+    list-style: none;
+    margin: 8px 0 12px;
+  }
+
+  ul li {
+    padding: 5px 0 5px 20px;
+    position: relative;
+    font-size: 14px;
+    color: #2c2c2c;
+    line-height: 1.6;
+  }
+
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 6px;
+    height: 2px;
+    background: var(--silver);
+  }
+
+  strong { color: var(--black); font-weight: 600; }
+
+  /* DATA TABLE */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 13px;
+  }
+
+  .data-table thead tr {
+    background: var(--black);
+    color: var(--white);
+  }
+
+  .data-table thead th {
+    padding: 10px 14px;
+    text-align: left;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+
+  .data-table tbody tr:nth-child(odd) { background: var(--white); }
+  .data-table tbody tr:nth-child(even) { background: var(--silver-pale); }
+
+  .data-table tbody td {
+    padding: 10px 14px;
+    color: #2c2c2c;
+    border-bottom: 1px solid var(--silver-light);
+    vertical-align: top;
+  }
+
+  .data-table tbody td:first-child { font-weight: 500; color: var(--black); }
+
+  /* CONTACT BOX */
+  .contact-box {
+    background: var(--black);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-top: 4px;
+  }
+
+  .contact-box-row {
+    display: flex;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+  }
+
+  .contact-box-row:last-child { border-bottom: none; }
+
+  .contact-label {
+    width: 110px;
+    padding: 11px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--silver);
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    flex-shrink: 0;
+    border-right: 1px solid rgba(255,255,255,0.07);
+  }
+
+  .contact-value {
+    padding: 11px 16px;
+    font-size: 13px;
+    color: var(--white);
+  }
+
+  .contact-value a { color: var(--silver-light); text-decoration: none; }
+  .contact-value a:hover { color: var(--white); }
+
+  /* FOOTER */
+  footer {
+    background: var(--black);
+    padding: 24px 32px;
+    text-align: center;
+  }
+
+  .footer-inner {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--silver);
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+  }
+
+  .footer-meta {
+    font-size: 11px;
+    color: rgba(165,172,175,0.5);
+    letter-spacing: 0.5px;
+  }
+
+  @media (max-width: 600px) {
+    .header-inner, main { padding-left: 20px; padding-right: 20px; }
+    .wordmark { font-size: 38px; }
+    .data-table { font-size: 12px; }
+    .data-table thead th, .data-table tbody td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="wordmark">INNES<span> FIT</span></div>
+    <div class="doc-title">Privacy Policy</div>
+    <div class="meta-row">
+      <span>Effective Date: May 9, 2025</span>
+      <span>Calgary, Alberta, Canada</span>
+    </div>
+  </div>
+  <div class="silver-bar"></div>
+</header>
+
+<main>
+
+  <div class="intro">
+    Innes Fit ("we," "us," or "our") is committed to protecting the privacy and security of your personal information. This Privacy Policy explains how we collect, use, store, and protect data — including health and fitness data retrieved from your WHOOP device — when you use our personal training and nutrition coaching services.
+    <br><br>
+    By using Innes Fit's services and connecting your WHOOP account, you agree to the practices described in this policy. If you do not agree, please discontinue use of our services.
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">1</span>
+      <span class="section-title">Information We Collect</span>
+    </div>
+    <div class="section-body">
+      <div class="sub-heading">1.1 Information You Provide Directly</div>
+      <ul>
+        <li>Full name and email address</li>
+        <li>Health and fitness goals</li>
+        <li>Coaching intake questionnaires and assessment responses</li>
+        <li>Payment and billing information (processed securely through third-party providers)</li>
+        <li>Communications between you and your coach</li>
+      </ul>
+
+      <div class="sub-heading">1.2 Data Retrieved from Your WHOOP Account</div>
+      <p>With your explicit authorization, Innes Fit connects to your WHOOP account via the WHOOP OAuth 2.0 API to retrieve the following categories of health data:</p>
+      <table class="data-table">
+        <thead>
+          <tr><th>Data Category</th><th>Examples</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Recovery Scores / HRV</td><td>Daily recovery %, heart rate variability (HRV), resting heart rate</td></tr>
+          <tr><td>Sleep Data</td><td>Sleep duration, sleep stages, sleep quality scores, respiratory rate</td></tr>
+          <tr><td>Workout / Strain Data</td><td>Strain scores, workout type, duration, calories burned, max heart rate</td></tr>
+          <tr><td>Body Measurements</td><td>Height, weight, maximum heart rate</td></tr>
+          <tr><td>User Profile</td><td>First name, last name, WHOOP user ID, email address</td></tr>
+        </tbody>
+      </table>
+
+      <div class="sub-heading">1.3 Technical and Usage Data</div>
+      <ul>
+        <li>Device type and operating system</li>
+        <li>Browser type and IP address</li>
+        <li>Pages and features accessed within the Innes Fit platform</li>
+        <li>Date and time of access</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">2</span>
+      <span class="section-title">How We Use Your Information</span>
+    </div>
+    <div class="section-body">
+      <p><strong>Delivering Coaching Services:</strong> Your WHOOP health data is used by your Innes Fit coach to design, monitor, and adjust personalized training and nutrition programs tailored to your recovery, sleep quality, and strain levels.</p>
+      <p><strong>Progress Tracking:</strong> We analyze trends in your health data over time to assess progress toward your goals and make evidence-based coaching decisions.</p>
+      <p><strong>Communication:</strong> We use your contact information to send program updates, check-ins, session reminders, and relevant health content.</p>
+      <p><strong>Platform Improvement:</strong> Aggregated, anonymized data may be used to improve our coaching methodologies and platform features.</p>
+      <p><strong>Legal and Compliance:</strong> We may use your information as required to comply with applicable laws, resolve disputes, or enforce our agreements.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">3</span>
+      <span class="section-title">Legal Basis for Processing (Canadian Residents)</span>
+    </div>
+    <div class="section-body">
+      <p>Innes Fit operates in compliance with the Personal Information Protection and Electronic Documents Act (PIPEDA) and applicable Alberta provincial privacy legislation. We collect and process your personal information based on:</p>
+      <ul>
+        <li>Your explicit consent, provided when you authorize the WHOOP integration and agree to this policy</li>
+        <li>The performance of a contract, where processing is necessary to deliver the coaching services you have engaged</li>
+        <li>Legitimate interests, such as improving our services through aggregated analytics</li>
+      </ul>
+      <p>You may withdraw consent at any time by disconnecting your WHOOP account and contacting us. Withdrawal of consent will not affect the lawfulness of processing prior to withdrawal.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">4</span>
+      <span class="section-title">Data Sharing and Disclosure</span>
+    </div>
+    <div class="section-body">
+      <p>Innes Fit does not sell, rent, or trade your personal information. We may share data only in the following limited circumstances:</p>
+      <p><strong>Service Providers:</strong> Trusted third-party vendors (e.g., payment processors, secure cloud storage, email platforms) who assist in operating our services and are bound by confidentiality obligations.</p>
+      <p><strong>WHOOP Platform:</strong> Data flows between your WHOOP account and Innes Fit only as authorized through the OAuth 2.0 connection you initiate. WHOOP's own Privacy Policy governs their data practices.</p>
+      <p><strong>Legal Requirements:</strong> If required by law, court order, or governmental authority, or to protect the rights, property, or safety of Innes Fit, our clients, or others.</p>
+      <p><strong>Business Transfers:</strong> In the event of a merger, acquisition, or sale of assets, your data may be transferred to the successor entity, with notice provided to you.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">5</span>
+      <span class="section-title">Data Retention</span>
+    </div>
+    <div class="section-body">
+      <p>We retain your personal information only for as long as necessary to fulfill the purposes described in this policy or as required by applicable law. Specifically:</p>
+      <ul>
+        <li>Active client data is retained for the duration of your coaching engagement plus 2 years</li>
+        <li>WHOOP health data retrieved via the API is retained for the duration of your active coaching program</li>
+        <li>Upon termination of services or your written request, personal data will be securely deleted or anonymized within 30 days</li>
+        <li>Billing records may be retained for up to 7 years as required by Canadian tax law</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">6</span>
+      <span class="section-title">Data Security</span>
+    </div>
+    <div class="section-body">
+      <p>We implement industry-standard technical and organizational safeguards to protect your data, including:</p>
+      <ul>
+        <li>Encrypted data transmission (TLS/HTTPS) for all API communications with WHOOP</li>
+        <li>Secure storage of WHOOP OAuth tokens — Client Secrets are never exposed client-side</li>
+        <li>Access controls limiting data access to authorized Innes Fit personnel only</li>
+        <li>Regular review of third-party service provider security practices</li>
+      </ul>
+      <p>While we take all reasonable precautions, no method of transmission or storage is 100% secure. In the event of a data breach affecting your rights, we will notify you as required by applicable law.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">7</span>
+      <span class="section-title">Your Rights and Choices</span>
+    </div>
+    <div class="section-body">
+      <p>You have the following rights regarding your personal information:</p>
+      <ul>
+        <li><strong>Access:</strong> Request a copy of the personal data we hold about you</li>
+        <li><strong>Correction:</strong> Request correction of inaccurate or incomplete information</li>
+        <li><strong>Deletion:</strong> Request deletion of your personal data, subject to legal retention requirements</li>
+        <li><strong>Withdrawal of Consent:</strong> Disconnect your WHOOP integration at any time through the WHOOP Developer Dashboard or by contacting us</li>
+        <li><strong>Portability:</strong> Request your data in a structured, commonly used format</li>
+        <li><strong>Opt-Out of Communications:</strong> Unsubscribe from marketing communications at any time via the unsubscribe link in any email</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at the address below. We will respond within 30 days.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">8</span>
+      <span class="section-title">Children's Privacy</span>
+    </div>
+    <div class="section-body">
+      <p>Innes Fit's services are intended for adults aged 18 and over. We do not knowingly collect personal information from individuals under 18. If we become aware that we have inadvertently collected data from a minor, we will delete it promptly.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">9</span>
+      <span class="section-title">Third-Party Services</span>
+    </div>
+    <div class="section-body">
+      <p>This policy does not govern the practices of WHOOP or any other third-party platforms you may connect to Innes Fit. We encourage you to review the privacy policies of WHOOP and any other services you use. Innes Fit is not responsible for the privacy practices of third parties.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">10</span>
+      <span class="section-title">Changes to This Policy</span>
+    </div>
+    <div class="section-body">
+      <p>We may update this Privacy Policy from time to time to reflect changes in our practices or applicable law. We will notify active clients of material changes via email or a prominent notice within the platform. The updated policy will take effect 14 days after notification unless you object.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">11</span>
+      <span class="section-title">Contact Us</span>
+    </div>
+    <div class="section-body">
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact:</p>
+      <div class="contact-box">
+        <div class="contact-box-row">
+          <div class="contact-label">Company</div>
+          <div class="contact-value">Innes Fit — Privacy Inquiries</div>
+        </div>
+        <div class="contact-box-row">
+          <div class="contact-label">Email</div>
+          <div class="contact-value"><a href="mailto:privacy@innesfit.ca">privacy@innesfit.ca</a></div>
+        </div>
+        <div class="contact-box-row">
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Calgary, Alberta, Canada</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">INNES FIT</div>
+    <div class="footer-meta">Privacy Policy &nbsp;·&nbsp; Effective May 9, 2025 &nbsp;·&nbsp; Calgary, Alberta, Canada</div>
+  </div>
+</footer>
+
+</body>
+</html>
